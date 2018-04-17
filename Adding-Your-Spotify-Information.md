@@ -14,3 +14,4 @@ This app was built using the `0.25.0` Spotify SDK. I've found their docs and SDK
 
 Spotify provides a rather poor tutorial you can check out [here](https://developer.spotify.com/technologies/spotify-ios-sdk/tutorial/). However, I found it more useful watching a helpful videos like the one by [Noobs2Ninjas](https://www.youtube.com/watch?v=YHV0WXZErrM) or [Jared Davidson](https://www.youtube.com/watch?v=dqad3XuMwHI). There is even an older video by [Brian Advent](https://www.youtube.com/watch?v=GeO00YdJ3cE) that talks about setting up the token exchange service. 
 
+There is a [README](https://github.com/rldaulton/queued-music/tree/master/Token-Swap-Service) for the token swap services that should also help you get it up and running. Personally, I used [Heroku](https://dashboard.heroku.com/) to get mine up and running. 
