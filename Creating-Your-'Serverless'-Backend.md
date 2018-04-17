@@ -1,4 +1,5 @@
 ### Deploying Microservices / Cloud Functions
+Since I happened to use Google Cloud Platform for this app, I'll briefly cover that here. However, the principle is the same for AWS or any other cloud service.
 
 1.) Visit the [Google Cloud Functions](https://cloud.google.com/functions/) welcome page, and sign up for a free trial, or sign in to your Google Cloud account.
 
